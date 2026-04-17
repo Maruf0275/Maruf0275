@@ -24,10 +24,9 @@
 ```python
 class Maruf:
     username    = "Maruf0275"
-    passions    = ["Cybersecurity", "Machine Learning", "Low-level Programming"]
-    os          = ["Linux 🐧 (Primary)", "Windows 🪟"]
+    passions    = ["Cybersecurity", "Machine Learning", "Programming"]
+    os          = ["Linux 🐧", "Windows 🪟"]
     currently   = "Breaking things ethically & building intelligent systems"
-    fun_fact    = "I speak both Assembly and Python — from bits to brains 🔬"
 ```
 
 ---
